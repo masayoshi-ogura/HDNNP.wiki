@@ -1,6 +1,6 @@
 ## python & packages
 - python: 2.7
-- quippy: compile (this)[https://libatoms.github.io/QUIP/install.html]
+- quippy: compile [this](https://libatoms.github.io/QUIP/install.html)
 - chainer: 3~
 - phonopy
 - dill
