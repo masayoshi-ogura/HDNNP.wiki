@@ -26,6 +26,10 @@ ii) Set Python environment on pyenv if needed
    => Build executable hdnnpy in some directory like as under ~/.pyenv/shims  
       You don’t need to know where hdnnpy exist because its PATH is set  
 
+ iii) Confirm the completion of installation  
+*   `$ which hdnnpy`  
+   => Check the existence of hdnnpy for confirming installation is completed   
+
 ### _Step-3. Create xyz file from VASP OUTCAR file_  
  i) Put or copy OUTCAR file in some directory  
 
@@ -33,9 +37,9 @@ ii) Set Python environment on pyenv if needed
 *   `$ vasp2xyz [PREFIX] [OUTCAR file] [XYZ file]`  
    => 3 parameters are mandatory  
       [PREFIX] : type name like as Crystal, Dimer, Surface, etc  
-      [OUTCAR file] : OUTCAR file name <input data>  
-      [XYZ file] : XYZ file name <output data>  
-      Example: $ vasp2xyz Crystal ./OUTCAR GaN.xyz  
+      [OUTCAR file] : OUTCAR file name (input data)  
+      [XYZ file] : XYZ file name (output data)  
+      Example: `$ vasp2xyz Crystal ./OUTCAR GaN.xyz`  
 
 ### _Step-4. Edit settings.py_  
 *  Copy “settings.py” under /HDNNP/test directory to adequate directory (Or just use it).  
