@@ -1,6 +1,8 @@
 [ Installing Pyenv and Python ]  
 ===============================  
   
+_Install Pyenv, Python on pyenv and necessary Python packages for HDNNP project_  
+***
 ### _Reference_  
 *    [Github pyenv](https://github.com/pyenv/pyenv-installer)
 *    [Qiita](https://qiita.com/mogom625/items/b1b673f530a05ec6b423)  
