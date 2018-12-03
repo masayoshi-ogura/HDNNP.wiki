@@ -69,11 +69,13 @@ ii) Set Python environment on pyenv if needed
 * If you want to run vasp2xyz and/or hadnnpy as batch job, make the job script for each server and submit.  
 
 * Example of job script for MUSE (SGE job)  
-      `#!/bin/csh`  
-      `#$ -cwd`  
-      `#$ -V -S /bin/bash`  
-      `#$ -N HDNNP-test`  
-      `#$ -q all.q`  
-      `#$ -pe smp 4`  
-      `export PYTHONPATH=`      [ -> This is not needed if it's included in /.bashrc ]  
-      `hdnnpy training`  
+```html
+    #!/bin/csh    
+    #$ -cwd    
+    #$ -V -S /bin/bash    
+    #$ -N HDNNP-test    
+    #$ -q all.q  
+    #$ -pe smp 4  
+    export PYTHONPATH=     [ -> This is not needed if it's included in /.bashrc ]  
+    hdnnpy training  
+```  
