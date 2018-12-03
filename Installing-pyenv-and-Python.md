@@ -8,7 +8,7 @@ _Install Pyenv, Python on pyenv and necessary Python packages for HDNNP project_
 *    [Qiita](https://qiita.com/mogom625/items/b1b673f530a05ec6b423)  
   
 ### _Step-1. Install Pyenv_
-  i) Reset PYTHONPATH for avoiding unexpected impact by system-standard Python  
+  i) Reset PYTHONPATH for preventing unexpected influence of system-standard Python  
 *    `$ export PYTHONPATH=`  
      => Above operation is not needed if it's already included in ~/.bashrc  
   
