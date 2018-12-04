@@ -26,9 +26,9 @@ ii) Set Python environment on pyenv if needed
    => Build executable hdnnpy in some directory like as under ~/.pyenv/shims  
       You don’t need to know where hdnnpy exist because its PATH is set  
 
- iii) Confirm the completion of installation  
+ iii) Confirm the completion of build  
 *   `$ which hdnnpy`  
-   => Check the existence of hdnnpy for confirming installation is completed   
+   => Check the existence of hdnnpy for confirming hdnnpy is successfully built   
 
 ### _Step-3. Create xyz file from VASP OUTCAR file_  
  i) Put or copy OUTCAR file in some directory  
