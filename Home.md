@@ -1,1 +1,1 @@
-HDNNP(High Dimension Nural Network Potential) is deep learning system for  
+_This is a implementation of High Dimensional Neural Network Potential(HDNNP) designed to reproduce Density Function Theory(DFT) calculation effectively with high flexibility, reactivity.  
