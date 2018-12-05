@@ -97,6 +97,7 @@ iii) Git clone or pull HDNNP
 * Git clone  
 ```html  
     $ git clone https://github.com/ogura-edu/HDNNP.git  
+        (=> Create HDNNP directory)  
     $ cd HDNNP  
 ```  
 * Or git pull if it's already cloned in past 
@@ -132,6 +133,7 @@ ii) Git clone or pull HDNNP
 * Git clone  
 ```html  
     $ git clone https://github.com/ogura-edu/HDNNP.git  
+        (=> Create HDNNP directory)  
     $ cd HDNNP  
 ```  
 * Or git pull if it's already cloned in past 
