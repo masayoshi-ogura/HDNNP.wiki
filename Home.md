@@ -16,7 +16,7 @@ _This is a implementation of High Dimensional Neural Network Potential (HDNNP) d
 4. Appendix  
 -- 補足 --
   
-* [Detail (English) =>](https://github.com/ogura-edu/HDNNP/wiki/How-to-run-hdnnpy-training)  
+* [Detail (English) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-I:-Preparing-HDNNP-Environment)  
   [詳細 (日本語) =>]()  
   
 ## Part II: Running hdnnpy (hdnnpyの実行)  
@@ -28,7 +28,7 @@ Step-2. Edit settings.py
 Step-3. Run hdnnpy training  
 -- hdnnpy trainingの実行 --  
     
-* [Detail (English) =>]()  
+* [Detail (English) =>](https://github.com/ogura-edu/HDNNP/wiki/How-to-run-hdnnpy-training)  
   [詳細 (日本語) =>]()  
   
 2.  
