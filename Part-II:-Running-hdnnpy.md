@@ -1,36 +1,7 @@
-[How to run hdnnpy training]   
+[Part II: Running hdnnpy]   
 ============================  
 
-### _Step-1. Preparation_  
-i) Add following description into .bashrc in your home directory if it’s not yet  
-*   `$ export PYTHONPATH=`  
-    => Each server may have some specific PATH setting for PYTHON and it affects  
-    running hdnnpy environment. So, it should be cleared at login to system.  
-
-ii) Set Python environment on pyenv if needed  
-*   `$ pyenv global 3.6.7`  
-    => in case python environment should be changed to 3.6.7  
-
-### _Step-2. Git clone or pull HDNNP repository and build executable hdnnpy script_  
- i) Git clone or pull  
-*   `$ git clone https://github.com/ogura-edu/HDNNP.git`  
-     => Create HDNNP directory  
-   `$ cd HDNNP`  
-
-  Or git pull if it’s already cloned in past  
-*   `$ cd HDNNP`  
-   `$ git pull`  
-
- ii) Build hdnnpy  
-*   `$ pip install –editable`  
-   => Build executable hdnnpy in some directory like as under ~/.pyenv/shims  
-      You don’t need to know where hdnnpy exist because its PATH is set  
-
- iii) Confirm the completion of build  
-*   `$ which hdnnpy`  
-   => Check the existence of hdnnpy for confirming hdnnpy is successfully built   
-
-### _Step-3. Create xyz file from VASP OUTCAR file_  
+### _Step-1. Create xyz file from VASP OUTCAR file_  
  i) Put or copy OUTCAR file in some directory  
 
  ii) in that directory, run vasp2xyz script  
@@ -41,7 +12,7 @@ ii) Set Python environment on pyenv if needed
       [XYZ file] : XYZ file name (output data)  
       Example: `$ vasp2xyz Crystal ./OUTCAR GaN.xyz`  
 
-### _Step-4. Edit settings.py_  
+### _Step-2. Edit settings.py_  
 *  Copy “settings.py” under /HDNNP/test directory to adequate directory (Or just use it).  
   Edit following part according to your running purpose and environment.  
   Values in comment line (started by “#”) is set by default. If you want to change it,  
@@ -60,7 +31,7 @@ ii) Set Python environment on pyenv if needed
 *   `Line 17~56:`  
     => Modify each value according to your running purpose  
 
-### _Step-5. Run hdnnpy training_  
+### _Step-3. Run hdnnpy training_  
 * At the directory which settings.py exists, run hdnnpy training.  
    `$ hdnnpy training`  
   => output directory and files are created  
