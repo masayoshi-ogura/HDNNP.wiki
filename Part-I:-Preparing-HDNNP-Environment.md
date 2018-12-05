@@ -1,7 +1,7 @@
-[ Installing Pyenv and Python ]  
+[ Part I: Preparing HDNNP Environment ]  
 ===============================  
   
-_Install Pyenv, Python on pyenv and necessary Python packages for HDNNP project_  
+_Install necessary Python packages for preparing HDNNP environment_  
 ***
 ### _Reference_  
 *    [Github pyenv](https://github.com/pyenv/pyenv-installer)
