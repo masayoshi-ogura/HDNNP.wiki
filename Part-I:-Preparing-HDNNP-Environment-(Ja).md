@@ -92,69 +92,67 @@ ii) 関連ある環境変数を.bashrcに登録
  => 1つ目は仮想環境の実態を作成する場所としてpipenvのルートディレクトリ直下の.venv/を指定  
     2つ目はpipenvのルートディレクトリから何階層下までを仮想環境管轄対象とするかの値として100(事実上全て)を指定  
   
-iii) Git clone または pull HDNNP  
-* Git clone  
+iii) HDNNPリポジトリをGit clone または Git pull  
+* 未だHDNNPをcloneしていなければGit cloneを実行  
 ```html  
     $ git clone https://github.com/ogura-edu/HDNNP.git  
-        (=> Create HDNNP directory)  
+        (=> HDNNPディレクトリが生成される)  
     $ cd HDNNP  
 ```  
-* Or git pull if it's already cloned in past 
+* 過去にHDNNPをclone済みであればgit pullを実行し最新版を取り込み 
 ```html  
     $ cd HDNNP  
     $ git pull  
 ```  
 
-iv) Build hdnnpy  
+iv) hdnnpyをビルド  
 ```html  
     $ pipenv install  
-    $ which hdnnpy         [=> Confirm the existence of hdnnpy]  
+    $ which hdnnpy         [=> hdnnpyがビルドされ存在していることを確認]  
 ```  
   
-### (3-2) Manual install by Pip  
- Install necessary packages one by one manually by pip command.  And build hdnnpy.  
+### (3-2) Pipによるマニュアルインストール  
+ Pipコマンドにより必要なパッケージをマニュアルで１つずつインストールし、hdnnpyをビルド  
   
-i) Install necessary packages  
+i) 必要なパッケージのインストール  
 ```html
-    $ pip install --upgrade pip   [=> Update pip to latest version if needed]
-    $ pyenv rehash                [=> Rehash shims environment]
-    $ pip install numpy           [=> Install arithmetic package]
-    $ pip install matplotlib      [=> Install data plotting package]
-    $ pip install chainer         [=> Install deep learining framework package]
-    $ pip install mpi4py          [=> Install message passing interface for parallel computing]
-    $ pip install setuptools      [=> Install package management tools]
-    $ pip install phonopy         [=> Install phonon calculation package]
-    $ pip install ase             [=> Install Atomic Simulation Environment]  
-    $ pip install scikit-optimize [=> Install optimization library for minimizing black-box functions ]
+    $ pip install --upgrade pip   [=> 必要に応じPipを最新版にアップデート]
+    $ pyenv rehash                [=> shims関連の環境を更新]
+    $ pip install numpy           [=> 数値演算パッケージのインストール]
+    $ pip install matplotlib      [=> データグラフ化パッケージのインストール]
+    $ pip install chainer         [=> 深層学習フレームワークのインストール]
+    $ pip install mpi4py          [=> 並列計算向けMessage Passing Interfaceのインストール]
+    $ pip install setuptools      [=> パッケージ管理ツールのインストール]
+    $ pip install phonopy         [=> Phonon演算パッケージのインストール]
+    $ pip install ase             [=> Atomic Simulation Environmentのインストール]  
+    $ pip install scikit-optimize [=> 機械学習におけるブラックボックス関数最小化のためのライブラリ群のインストール]
 ```  
   
-ii) Git clone or pull HDNNP  
-* Git clone  
+ii) HDNNPリポジトリをGit clone または Git pull  
+* 未だHDNNPをcloneしていなければGit cloneを実行  
 ```html  
     $ git clone https://github.com/ogura-edu/HDNNP.git  
-        (=> Create HDNNP directory)  
+        (=> HDNNPディレクトリが生成される)  
     $ cd HDNNP  
 ```  
-* Or git pull if it's already cloned in past 
+* 過去にHDNNPをclone済みであればgit pullを実行し最新版を取り込み 
 ```html  
     $ cd HDNNP  
     $ git pull  
 ```  
 
-iii) Build hdnnpy  
+iv) hdnnpyをビルド  
 ```html  
-    $ pip install --editable  
-    $ which hdnnpy             [=> Confirm the existence of hdnnpy]  
+    $ pipenv install  
+    $ which hdnnpy         [=> hdnnpyがビルドされ存在していることを確認]  
 ```  
   
-### _Appendix_
-1. Knowledge Base for trouble shooting  
+### 補足
+1. トラブルシューティング用Knowledge Base  
 (i) PYTHONPATH  
-    PYTHONPATH is PATH for default Python system and it may affect installation of Pyhton module and so on.  
-    If you encounter the error which seems to be caused by referring unexpected version of Python,  
-    there is a possibility to be corrected by resetting PYTHONPATH.  
+    通常PYTHONPATHにはシステムデフォルトのPythonへのパスが設定されており、新たなPythonのインストール時などに影響を及ぼす場合あり。もし想定外のバージョンのPythonが参照されたことによるエラーに遭遇した場合は、このPYTHONPATHをリセットすることでエラー回避が出来る可能性あり。  
 *    `$ export PYTHONPATH=`  
   
 2. Quippy  
-The latest HDNNP doesn't require quippy but just for reference.  
+最新版のHDNNPではquippyパッケージは不要となったが、参考のためquippyのインストール方法を記載  
 [How to install quippy](https://github.com/ogura-edu/HDNNP/wiki/Reference-Installing-QUIP-and-quippy)  
