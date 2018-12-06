@@ -44,9 +44,9 @@
   
   
 ## 4. Appendix  
-### (1) Run by job script_  
+### 1. Run as batch job_  
 * If you want to run hadnnpy and so on as batch job, make the job script for each server and submit.  
-  (Caution) Pipenv shell doesn't work well for batch job, so adding 'pipenv run' to each run command is needed in job script when pipenv environmental is used.  
+  (Caution) Pipenv shell doesn't work well for batch job, so adding 'pipenv run' to each run command is needed in job script as follows when pipenv environmental is used.  
   
 * Example of job script for MUSE (SGE job)  
 ```html
