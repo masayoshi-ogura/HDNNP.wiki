@@ -28,8 +28,8 @@ Step-2. Edit settings.py
 Step-3. Run hdnnpy training  
 -- hdnnpy trainingの実行 --  
     
-* [Detail (English) =>](https://github.com/ogura-edu/HDNNP/wiki/How-to-run-hdnnpy-training)  
-  [詳細 (日本語) =>](https://github.com/ogura-edu/HDNNP/wiki/How-to-run-hdnnpy-training-(Ja))  
+* [Detail (English) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-II:-Running-hdnnpy)  
+  [詳細 (日本語) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-II:-Running-hdnnpy-(Ja))  
   
 2.  
 
