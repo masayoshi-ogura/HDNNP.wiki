@@ -1,7 +1,8 @@
 [Part II: Running hdnnpy]   
 ============================  
-
-### _Step-1. Create xyz file from VASP OUTCAR file_  
+  
+## 1. Training
+### _Step-1. Create XYZ file from VASP OUTCAR file_  
  i) Put or copy OUTCAR file in some directory  
 
  ii) in that directory, run vasp2xyz script  
@@ -35,18 +36,30 @@
 * At the directory which settings.py exists, run hdnnpy training.  
    `$ hdnnpy training`  
   => output directory and files are created  
-
-### _Appendix. Run vasp2xyz / hdnnpy by job script_  
-* If you want to run vasp2xyz and/or hadnnpy as batch job, make the job script for each server and submit.  
-
+  
+## 2.  
+  
+  
+## 3.  
+  
+  
+## 4. Appendix  
+(1) Run by job script_  
+* If you want to run hadnnpy and so on as batch job, make the job script for each server and submit.  
+  (Caution) Pipenv shell doesn't work well for batch job, so adding 'pipenv run' to each run command  
+  is needed in job script when pipenv environmental is used.  
+  
 * Example of job script for MUSE (SGE job)  
 ```html
-    #!/bin/csh    
-    #$ -cwd    
-    #$ -V -S /bin/bash    
-    #$ -N HDNNP-test    
-    #$ -q all.q  
-    #$ -pe smp 4  
-    export PYTHONPATH=     [ -> This is not needed if it's included in /.bashrc ]  
-    hdnnpy training  
+    #!/bin/zsh
+    #$ -cwd
+    #$ -V -S /bin/bash
+    #$ -N HDNNP
+    #$ -j yes
+    #$ -q all.q
+    #$ -pe x24 24
+
+    pipenv run mpirun -np 24 hdnnpy training     [=> 'pipenv run' is added]
 ```  
+  
+
