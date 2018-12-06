@@ -71,7 +71,7 @@ _Install necessary Python packages for preparing HDNNP environment_
 ### _Step-3. Install necessary Python packages and build hdnnpy_  
 There are 2 way of installing necessary Python packages. (3-1) is simpler and recommended way.  
 
-### (3-1) Install by Pipenv  
+### (3-1) Install by Pipenv  [Recommended]  
  Install necessary packages automatically by pipenv according to pipfile.  
  And build hdnnpy on pipenv environment.  
 *    Reference  
@@ -89,8 +89,8 @@ ii) Set related environmental variables in .bashrc
     $ echo 'export PIPENV_MAX_DEPTH=100' >> ~/.bashrc
     $ source ~/.bashrc
 ```  
- => 1st one sets the buid location of actual environment under /(pipenv directory)/.venv/  
-    2nd one sets number of layer which is controled by pipenv to "100" (= ~all layer)  
+ => 1st one sets the buid location of actual environment under /(pipenv root directory)/.venv/  
+    2nd one sets the number of layer which is controled by pipenv to "100" (= ~all layer)  
   
 iii) Git clone or pull HDNNP  
 * Git clone  
@@ -109,6 +109,32 @@ iv) Build hdnnpy
 ```html  
     $ pipenv install  
     $ which hdnnpy         [=> Confirm the existence of hdnnpy]  
+```  
+  
+v) Activate Pipenv control  
+Activate Pipenv control by activating Pipenv shell or using 'pipenv run'  
+  
+(v-1) Activate Pipenv shell  
+```html  
+    $ pipenv shell  
+```  
+=> Pipenv shell is activated and following operation is controled by pipenv until terminating shell.  
+ Current directory is moved to pipenv root directory (which includes pipfile).  
+ During shell is activated, environmental name is shown in front of command prompt like as  
+```html  
+    (HDNNP) [user@muse HDNNP]$    [=> "(HDNNP)" in top is environmental name]   
+```  
+When you want to terminate pipenv shell mode, type 'exit'  
+```html  
+    (HDNNP) [user@muse HDNNP]$ exit  
+    exit  
+    [user@muse HDNNP]$
+```  
+  
+(v-2) Use 'pipenv run'  
+Use Pipenv control by adding 'pipenv run' in front of each command like as  
+```html  
+    [user@muse HDNNP]$ pipenv run hdnnpy trining    [=> run 'hdnnpy training' under pipenv control]  
 ```  
   
 ### (3-2) Manual install by Pip  
