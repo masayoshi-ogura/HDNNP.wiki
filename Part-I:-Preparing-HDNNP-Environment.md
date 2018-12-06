@@ -13,7 +13,7 @@ _Install necessary Python packages for preparing HDNNP environment_
     $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash  
     $ pyenv update  
 ```  
-  ii) Set ~/.bashrc
+  ii) Set related environmental variables in .bashrc
 ```html
     $ echo 'export PATH="$HOME/.pyenv/bin:$PATH"' >> ~/.bashrc
     $ echo 'eval "$(pyenv init -)"' >> ~/.bashrc
@@ -83,14 +83,14 @@ i) Install Pipenv
     $ pip install --upgrade pip  [=> Update pip to latest version if needed]
     $ pip install pipenv         [=> Install Pipenv]  
 ```  
-ii) Set related environmental parameter in .bashrc  
+ii) Set related environmental variables in .bashrc  
 ```html  
     $ echo 'export PIPENV_VENV_IN_PROJECT=1' >> ~/.bashrc  
     $ echo 'export PIPENV_MAX_DEPTH=100' >> ~/.bashrc
     $ source ~/.bashrc
 ```  
- => Actual environment will be built under /(pipenv directory)/.venv/  
-    And number of layer which is controled by pipenv is set to "100"  
+ => 1st one sets the buid location of actual environment under /(pipenv directory)/.venv/  
+    2nd one sets number of layer which is controled by pipenv to "100" (= ~all layer)  
   
 iii) Git clone or pull HDNNP  
 * Git clone  
