@@ -31,7 +31,7 @@
 *   `Line 17~56:`  
     => 使用目的に応じ適宜値を変更  
 
-### _Step-3. hdnnpy trainingを実行_  
+### _Step-3. hdnnpy trainを実行_  
 * Step-4で作成したsettings.pyが存在するディレクトリにてhdnnpy trainingを実行  
    `$ hdnnpy train`  
   => 実行すると各種出力ファイルが生成される  
