@@ -1,7 +1,7 @@
 [Part II: hdnnpyの実行方法]   
 ============================  
   
-## 1. 学習 (Training)  
+## 1. 学習 (Train)  
 ### _Step-1. VASP OUTCARファイルからXYZファイルを作成_  
  i) OUTCARファイルを任意のディレクトリにコピー（又はそのまま使用）  
 
@@ -33,7 +33,7 @@
 
 ### _Step-3. hdnnpy trainingを実行_  
 * Step-4で作成したsettings.pyが存在するディレクトリにてhdnnpy trainingを実行  
-   `$ hdnnpy training`  
+   `$ hdnnpy train`  
   => 実行すると各種出力ファイルが生成される  
   
 ## 2.  
