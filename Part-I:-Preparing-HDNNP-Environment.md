@@ -3,23 +3,19 @@
   
 _Install necessary Python packages for preparing HDNNP environment_  
 ***
-### _Reference_  
-*    [Github pyenv](https://github.com/pyenv/pyenv-installer)
-*    [Qiita](https://qiita.com/mogom625/items/b1b673f530a05ec6b423)  
   
-### _Step-1. Install Pyenv_
-  i) Launch pyenv installer from Github and update  
+### _Step-1. Install Pyenv_  
+*    Reference  
+    [Qiita: How to install Pyenv](https://qiita.com/koooooo/items/b21d87ffe2b56d0c589b)  
+  
+  i) Install Pyenv from Github and set related environmental variables in .bashrc_profile  
 ```html  
-    $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash  
-    $ pyenv update  
-```  
-  ii) Set related environmental variables in .bashrc
-```html
-    $ echo 'export PATH="$HOME/.pyenv/bin:$PATH"' >> ~/.bashrc
-    $ echo 'eval "$(pyenv init -)"' >> ~/.bashrc
-    $ echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bashrc
-    $ source ~/.bashrc
-    $ pyenv –v		                    [=> Confirm pyenv version]  
+    $ git clone https://github.com/pyenv/pyenv.git ~/.pyenv  
+    $ echo 'export PYENV_ROOT="$HOME/.pyenv"'>>~/.bash_profile  
+    $ echo 'export PATH="$PYENV_ROOT/bin:$PATH"'>>~/.bash_profile  
+    $ echo 'eval "$(pyenv init -)"'>>~/.bash_profile  
+    $ source ~/.bash_profile  
+    $ pyenv –v		                    [=> Confirm PATH to pyenv is active]  
 ```  
 => Pyenv has been installed under hidden directory ~/.pyenv  
   
@@ -108,7 +104,6 @@ iii) Git clone or pull HDNNP
 iv) Build hdnnpy  
 ```html  
     $ pipenv install  
-    $ which hdnnpy         [=> Confirm the existence of hdnnpy]  
 ```  
   
 v) Activate Pipenv control  
@@ -116,13 +111,14 @@ Activate Pipenv control by activating Pipenv shell or using 'pipenv run'
   
 (v-1) Activate Pipenv shell  
 ```html  
-    $ pipenv shell  
+    [user@muse HDNNP]$ pipenv shell             [=> Activate shell]  
+    (HDNNP) [user@muse HDNNP]$                  [=> "(HDNNP)" in top is environmental name]   
 ```  
 => Pipenv shell is activated and following operation is controled by pipenv until terminating shell.  
  Current directory is moved to pipenv root directory (which includes pipfile).  
- During shell is activated, environmental name is shown in front of command prompt like as  
+ During shell is activated, environmental name is shown in front of command prompt like as "(HDNNP)"  
 ```html  
-    (HDNNP) [user@muse HDNNP]$    [=> "(HDNNP)" in top is environmental name]   
+    (HDNNP) [user@muse HDNNP]$ which hdnnpy     [=> Confirm the existence of hdnnpy]  
 ```  
 When you want to terminate pipenv shell mode, type 'exit'  
 ```html  
@@ -134,7 +130,7 @@ When you want to terminate pipenv shell mode, type 'exit'
 (v-2) Use 'pipenv run'  
 Use Pipenv control by adding 'pipenv run' in front of each command like as  
 ```html  
-    [user@muse HDNNP]$ pipenv run hdnnpy trining    [=> run 'hdnnpy training' under pipenv control]  
+    [user@muse HDNNP]$ pipenv run which hdnnpy    [=> run 'which hdnnpy' under pipenv control]  
 ```  
   
 ### (3-2) Manual install by Pip  
