@@ -32,7 +32,7 @@
 *   `Line 17~56:`  
     => Modify each value according to your running purpose  
 
-### _Step-3. Run hdnnpy training_  
+### _Step-3. Run hdnnpy train_  
 * At the directory which settings.py exists, run hdnnpy training.  
    `$ hdnnpy train`  
   => output directory and files are created  
