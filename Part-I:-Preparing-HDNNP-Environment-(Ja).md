@@ -3,25 +3,21 @@
   
 _HDNNP実行環境構築に必要なPythonパッケージのインストール_  
 ***
-### 参照  
-*    [Github pyenv](https://github.com/pyenv/pyenv-installer)
-*    [Qiita](https://qiita.com/mogom625/items/b1b673f530a05ec6b423)  
   
 ### _Step-1. Pyenvのインストール_
-  i) GithubのPyenvインストーラを起動／実行し、最新版へのアップデートも実行  
+*    参照  
+    [Qiita：Pyenvのインストール](https://qiita.com/koooooo/items/b21d87ffe2b56d0c589b)  
+
+  i) GithubからPyenvをインストールし、必要な環境変数を.bash_profileに登録  
 ```html  
-    $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash  
-    $ pyenv update  
+    $ git clone https://github.com/pyenv/pyenv.git ~/.pyenv  
+    $ echo 'export PYENV_ROOT="$HOME/.pyenv"'>>~/.bash_profile  
+    $ echo 'export PATH="$PYENV_ROOT/bin:$PATH"'>>~/.bash_profile  
+    $ echo 'eval "$(pyenv init -)"'>>~/.bash_profile  
+    $ source ~/.bash_profile  
+    $ pyenv –v		                    [=> PyenvにPATHが通っていることを確認]  
 ```  
-  ii) 必要な環境変数の.bashrcへの登録
-```html
-    $ echo 'export PATH="$HOME/.pyenv/bin:$PATH"' >> ~/.bashrc
-    $ echo 'eval "$(pyenv init -)"' >> ~/.bashrc
-    $ echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bashrc
-    $ source ~/.bashrc
-    $ pyenv –v		                    [=> Pyenvのバージョンを確認]  
-```  
-=> 以上でPyenvを隠しディレクトリ ~/.pyenv以下にインストール  
+=> 以上でPyenvが隠しディレクトリ ~/.pyenv以下にインストールされた  
   
 ### _Step-2. Pyenv仮想環境上にPythonのインストール_
   i) インストール可能なPythonのバージョンを確認
@@ -108,7 +104,32 @@ iii) HDNNPリポジトリをGit clone または Git pull
 iv) hdnnpyをビルド  
 ```html  
     $ pipenv install  
-    $ which hdnnpy         [=> hdnnpyがビルドされ存在していることを確認]  
+```  
+  
+v) Pipenv管理環境に移行  
+Pipenv shellアクティブ化または'pipenv run'使用によりPipenv管理環境を有効化  
+(v-1) Pipenv shellアクティブ化  
+```html  
+    [user@muse HDNNP]$ pipenv shell               [=> shellをアクティブ化]  
+    (HDNNP) [user@muse HDNNP]$                    [=> 冒頭に環境名"(HDNNP)"が表示される]   
+```  
+=> Pipenvシェルがアクティブ化され、以降のオペレーションはシェルが終了するまでpipenv管理下となる。  
+シェルがアクティブの間、コマンドプロンプトの冒頭に環境名（例："(HDNNP)"）が表示される  
+カレントディレクトリはpipenvルートディレクトリ（pipfileが存在）に移動。  
+```html  
+    (HDNNP) [user@muse HDNNP]$ which hdnnpy       [=> hdnnpyがビルドされ存在していることを確認]  
+```  
+シェルを終了するには'exit'コマンドを入力  
+```html  
+    (HDNNP) [user@muse HDNNP]$ exit  
+    exit  
+    [user@muse HDNNP]$  
+```  
+(v-2) 'pipenv run'によるpipenv管理環境の有効化  
+実行するコマンドの前に都度'pipenv run'を付加することでpipenv管理環境にて実行  
+実行例：  
+```html  
+    [user@muse HDNNP]$ pipenv run which hdnnpy    [=> pipenv管理環境にて'which hdnnpy'を実行]  
 ```  
   
 ### (3-2) Pipによるマニュアルインストール  
