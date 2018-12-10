@@ -1,7 +1,7 @@
 [Part II: Running hdnnpy]   
 ============================  
   
-## 1. Training
+## 1. Train
 ### _Step-1. Create XYZ file from VASP OUTCAR file_  
  i) Put or copy OUTCAR file in some directory  
 
@@ -34,7 +34,7 @@
 
 ### _Step-3. Run hdnnpy training_  
 * At the directory which settings.py exists, run hdnnpy training.  
-   `$ hdnnpy training`  
+   `$ hdnnpy train`  
   => output directory and files are created  
   
 ## 2.  
