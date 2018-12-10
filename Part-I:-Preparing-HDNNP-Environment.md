@@ -8,7 +8,7 @@ _Install necessary Python packages for preparing HDNNP environment_
 *    Reference  
     [Qiita: How to install Pyenv](https://qiita.com/koooooo/items/b21d87ffe2b56d0c589b)  
   
-  i) Install Pyenv from Github and set related environmental variables in .bashrc_profile  
+  i) Install Pyenv from Github and set related environmental variables in .bash_profile  
 ```html  
     $ git clone https://github.com/pyenv/pyenv.git ~/.pyenv  
     $ echo 'export PYENV_ROOT="$HOME/.pyenv"'>>~/.bash_profile  
@@ -115,8 +115,8 @@ Activate Pipenv control by activating Pipenv shell or using 'pipenv run'
     (HDNNP) [user@muse HDNNP]$                  [=> "(HDNNP)" in top is environmental name]   
 ```  
 => Pipenv shell is activated and following operation is controled by pipenv until terminating shell.  
+ During shell is activated, environmental name is shown in front of command prompt like as "(HDNNP)".  
  Current directory is moved to pipenv root directory (which includes pipfile).  
- During shell is activated, environmental name is shown in front of command prompt like as "(HDNNP)"  
 ```html  
     (HDNNP) [user@muse HDNNP]$ which hdnnpy     [=> Confirm the existence of hdnnpy]  
 ```  
