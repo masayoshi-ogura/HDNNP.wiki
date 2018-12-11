@@ -13,8 +13,8 @@
       [XYZ file] : XYZ file name (output data)  
       Example: `$ vasp2xyz Crystal ./OUTCAR GaN.xyz`  
 
-### _Step-2. Edit settings.py_  
-*  Copy “settings.py” under /HDNNP/test directory to adequate directory (Or just use it).  
+### _Step-2. Edit config.py_  
+*  Copy “config.py” under /HDNNP/test directory to adequate directory (Or just use it).  
   Edit following part according to your running purpose and environment.  
   Values in comment line (started by “#”) is set by default. If you want to change it,  
   activate its line and modify the value.  
@@ -33,7 +33,7 @@
     => Modify each value according to your running purpose  
 
 ### _Step-3. Run hdnnpy train_  
-* At the directory which settings.py exists, run hdnnpy training.  
+* At the directory which config.py exists, run hdnnpy train.  
    `$ hdnnpy train`  
   => output directory and files are created  
   
