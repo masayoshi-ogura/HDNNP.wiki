@@ -179,7 +179,7 @@ iii) Build hdnnpy
   
 2. Quippy  
 The latest HDNNP doesn't require quippy but just for reference.  
-[How to install quippy](https://github.com/ogura-edu/HDNNP/wiki/%5BReference%5D-Installing-QUIP-and-quippy)  
+[How to install quippy](https://github.com/ogura-edu/HDNNP/wiki/Reference-:-Installing-QUIP-and-quippy)  
 
 
 
