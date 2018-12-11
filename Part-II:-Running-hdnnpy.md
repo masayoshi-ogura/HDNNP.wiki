@@ -37,13 +37,16 @@
    `$ hdnnpy train`  
   => output directory and files are created  
   
-## 2.  
+## 2. Predict  
+ (Not yet)    
   
+## 3. Param-search  
+ (Not yet)  
+ 
+## 4. Sym-func  
+ (Not yet)  
   
-## 3.  
-  
-  
-## 4. Appendix  
+## 5. Appendix  
 ### 1. Run as batch job_  
 * If you want to run hadnnpy and so on as batch job, make the job script for each server and submit.  
   (Caution) Pipenv shell doesn't work well for batch job, so adding 'pipenv run' to each run command is needed in job script as follows when pipenv environmental is used.  
