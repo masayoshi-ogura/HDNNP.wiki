@@ -22,8 +22,8 @@ _This is a implementation of High Dimensional Neural Network Potential (HDNNP) d
 1. Train (学習)  
 Step-1. Creat XYZ file from VASP OUTCAR file  
 -- VASP OUTCARファイルからXYZファイルの生成 --  
-Step-2. Edit settings.py  
--- settings.pyの編集 --  
+Step-2. Edit config.py  
+-- config.pyの編集 --  
 Step-3. Run hdnnpy train  
 -- hdnnpy trainの実行 --  
   
