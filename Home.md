@@ -13,8 +13,7 @@ _This is a implementation of High Dimensional Neural Network Potential (HDNNP) d
 ---- Pipenvによるインストール（推奨） ----  
 (3-2) Manual install by Pip  
 ---- Pipによるマニュアルインストール ----  
-4. Appendix  
--- 補足 --
+4. Appendix (補足)  
   
 * [Detail (English) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-I:-Preparing-HDNNP-Environment)  
   [詳細 (日本語) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-I:-Preparing-HDNNP-Environment-(Ja))  
@@ -27,17 +26,16 @@ Step-2. Edit settings.py
 -- settings.pyの編集 --  
 Step-3. Run hdnnpy train  
 -- hdnnpy trainの実行 --  
-    
-* [Detail (English) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-II:-Running-hdnnpy)  
-  [詳細 (日本語) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-II:-Running-hdnnpy-(Ja))  
   
-2.  
+2. Predict (Not yet)  
   
-3.  
+3. Param-search (Not yet)   
   
-4.  
-
+4. Sym-func (Not yet)  
+  
 5. Appendix (補足)  
  
+* [Detail (English) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-II:-Running-hdnnpy)  
+  [詳細 (日本語) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-II:-Running-hdnnpy-(Ja))  
 
 
