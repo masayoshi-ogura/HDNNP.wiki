@@ -11,7 +11,6 @@ _HDNNP実行環境構築に必要なPythonパッケージのインストール_
   i) GithubからPyenvをインストールし、必要な環境変数を.bash_profileに登録  
 ```html  
     $ git clone https://github.com/pyenv/pyenv.git ~/.pyenv  
-    $ echo 'export PATH="$HOME/.pyenv/bin:$PATH"'>>~/.bash_profile  
     $ echo 'export PYENV_ROOT="$HOME/.pyenv"'>>~/.bash_profile  
     $ echo 'export PATH="$PYENV_ROOT/bin:$PATH"'>>~/.bash_profile  
     $ echo 'eval "$(pyenv init -)"'>>~/.bash_profile  
