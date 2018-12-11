@@ -176,4 +176,4 @@ iv) hdnnpyをビルド
   
 2. Quippy  
 最新版のHDNNPではquippyパッケージは不要となったが、参考のためquippyのインストール方法を記載  
-[How to install quippy](https://github.com/ogura-edu/HDNNP/wiki/Reference-Installing-QUIP-and-quippy)  
+[How to install quippy](https://github.com/ogura-edu/HDNNP/wiki/Reference-:-Installing-QUIP-and-quippy)  
