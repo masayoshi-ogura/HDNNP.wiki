@@ -20,18 +20,24 @@ _This is a implementation of High Dimensional Neural Network Potential (HDNNP) d
   [詳細 (日本語) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-I:-Preparing-HDNNP-Environment-(Ja))  
   
 ## Part II: Running hdnnpy (hdnnpyの実行)  
-1. Training (学習)  
+1. Train (学習)  
 Step-1. Creat XYZ file from VASP OUTCAR file  
 -- VASP OUTCARファイルからXYZファイルの生成 --  
 Step-2. Edit settings.py  
 -- settings.pyの編集 --  
-Step-3. Run hdnnpy training  
--- hdnnpy trainingの実行 --  
+Step-3. Run hdnnpy train  
+-- hdnnpy trainの実行 --  
     
 * [Detail (English) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-II:-Running-hdnnpy)  
   [詳細 (日本語) =>](https://github.com/ogura-edu/HDNNP/wiki/Part-II:-Running-hdnnpy-(Ja))  
   
 2.  
+  
+3.  
+  
+4.  
 
+5. Appendix (補足)  
+ 
 
 
