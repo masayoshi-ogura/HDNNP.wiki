@@ -13,8 +13,8 @@
       [XYZ file] : XYZファイル名（出力データ）  
       実行例: `$ vasp2xyz Crystal ./OUTCAR GaN.xyz`  
   
-### _Step-2. settings.pyを編集_  
-*  /HDNNP/testディレクトリ下の“settings.py”ファイルを任意のディレクトリにコピー（又はそのまま使用）し  
+### _Step-2. config.pyを編集_  
+*  /HDNNP/testディレクトリ下の“config.py”ファイルを任意のディレクトリにコピー（又はそのまま使用）し  
   hdnnpyの使用目的や実行環境に合わせてパラメータを編集。なおコメント行（"#"で始まる行）はデフォルトの値が  
   使用されるが、目的に応じて値を変更したい場合はその行を編集しアクティベート（"#"を削除）  
 
@@ -32,7 +32,7 @@
     => 使用目的に応じ適宜値を変更  
 
 ### _Step-3. hdnnpy trainを実行_  
-* Step-4で作成したsettings.pyが存在するディレクトリにてhdnnpy trainingを実行  
+* Step-4で作成したconfig.pyが存在するディレクトリにてhdnnpy trainを実行  
    `$ hdnnpy train`  
   => 実行すると各種出力ファイルが生成される  
   
