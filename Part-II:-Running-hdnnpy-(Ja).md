@@ -23,8 +23,7 @@
     => 'data/GaN.xyz'を上記Step-3で作成したXYZファイル名（含むディレクトリ）に変更  
 
 *   `Line 16: # stg.dataset.config = ['all']`  
-    => デフォルト設定の‘all’は、XYZファイルに含まれる全てのconfig_typeを自動抽出。もし特定の  
-      config_typeのみを対象としたい場合はこの行をアクティベートし、allの代わりに対象のconfig_typeを記述   
+    => デフォルト設定の‘all’は、XYZファイルに含まれる全てのconfig_typeを自動抽出。もし特定のconfig_typeのみを対象としたい場合はこの行をアクティベートし、allの代わりに対象のconfig_typeを記述。   
 
 *   `Line 17~56:`  
     => 使用目的に応じ適宜値を変更  
