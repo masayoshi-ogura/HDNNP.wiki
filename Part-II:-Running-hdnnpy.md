@@ -1,7 +1,9 @@
 [Part II: Running hdnnpy]   
 ============================  
+### _hdnnpy has 4 running mode : Train/Predict/Param-search/Sym-func_  
   
-## 1. Train
+## 1. Train  
+_[Train a HDNNP to optimize energies and/or forces]_  
 ### _Step-1. Create XYZ file from VASP OUTCAR file_  
  i) Put or copy OUTCAR file in some directory  
 
@@ -38,12 +40,15 @@
   => output directory and files are created  
   
 ## 2. Predict  
+_[Predict energies and/or forces for atomic structures using trained HDNNP]_  
  (Not yet)    
   
 ## 3. Param-search  
+_[Search for the best set of hyperparameters using Bayesian Optimization method]_  
  (Not yet)  
  
 ## 4. Sym-func  
+_[Calculate symmetry functions of atomic structures]_  
  (Not yet)  
   
 ## 5. Appendix  
