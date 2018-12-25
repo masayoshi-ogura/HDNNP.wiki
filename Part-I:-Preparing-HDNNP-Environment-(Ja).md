@@ -17,7 +17,7 @@ _HDNNP実行環境構築に必要なPythonパッケージのインストール_
     $ source ~/.bash_profile  
     $ pyenv –v		                    [=> PyenvにPATHが通っていることを確認]  
 ```  
-=> 以上でPyenvが隠しディレクトリ ~/.pyenv以下にインストールされた  
+=> 以上でPyenvが隠しディレクトリ ~/.pyenv以下にインストールされる  
   
 ### _Step-2. Pyenv仮想環境上にPythonのインストール_
   i) インストール可能なPythonのバージョンを確認
