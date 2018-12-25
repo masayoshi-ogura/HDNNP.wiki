@@ -103,7 +103,7 @@ iii) Git clone or pull HDNNP
 
 iv) Build hdnnpy  
 ```html  
-    $ pipenv install  
+    $ pipenv install --dev 
 ```  
   
 v) Activate Pipenv control  
