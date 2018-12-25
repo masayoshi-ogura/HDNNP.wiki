@@ -103,7 +103,7 @@ iii) HDNNPリポジトリをGit clone または Git pull
 
 iv) hdnnpyをビルド  
 ```html  
-    $ pipenv install  
+    $ pipenv install --dev  
 ```  
   
 v) Pipenv管理環境に移行  
