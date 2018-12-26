@@ -85,7 +85,7 @@ _[Predict energies and/or forces for atomic structures using trained HDNNP]_
          ex.) =0
 ```  
   
-### _Step-3. Run hdnnpy predict_  
+### _Step-2. Run hdnnpy predict_  
 * At the directory which prediction_config.py exists, run hdnnpy predict.  
    `$ hdnnpy predict`  
 
