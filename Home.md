@@ -25,8 +25,8 @@ hdnnpy has 2 running mode : Train/Predict
 1. Train (学習)  
 [Train a HDNNP to optimize energies and/or forces]  
 -- [エネルギー and/or 力を最適化するHDNNPの学習] --  
-Step-1. Creat XYZ file from VASP OUTCAR file  
--- VASP OUTCARファイルからXYZファイルの生成 --  
+Step-1. Pre-processing: Prepare XYZ file  
+-- 事前処理：XYZファイルの準備 --  
 Step-2. Edit training_config.py  
 -- training_config.pyの編集 --  
 Step-3. Run hdnnpy train  
@@ -35,6 +35,10 @@ Step-3. Run hdnnpy train
 2. Predict (Not yet)  
 [Predict energies and/or forces for atomic structures using trained HDNNP]  
 -- [学習されたHDNNPを使用した原子構造に対するエネルギー and/or 力の予測] --  
+Step-1. Edit prediction_config.py  
+-- prediction_config.pyの編集 --  
+Step-2. Run hdnnpy predict  
+-- hdnnpy predictの実行 --  
   
 3. Appendix (補足)  
  
