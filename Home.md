@@ -32,7 +32,7 @@ Step-2. Edit training_config.py
 Step-3. Run hdnnpy train  
 -- hdnnpy trainの実行 --  
   
-2. Predict (Not yet)  
+2. Predict (予測)  
 [Predict energies and/or forces for atomic structures using trained HDNNP]  
 -- [学習されたHDNNPを使用した原子構造に対するエネルギー and/or 力の予測] --  
 Step-1. Edit prediction_config.py  
