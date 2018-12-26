@@ -5,7 +5,7 @@
 ## 1. Train  
 _[Train a HDNNP to optimize energies and/or forces]_  
 ### _Step-1. Pre-processing: Prepare XYZ file_  
-HDNNP training application supports only .xyz file format. Prepare .xyz file by using following conversion tool from OUTCAR file of VASP to .xyz format file, or any other conversion tool from output file of some DFT calculation program to .xyz format file.  
+HDNNP training application supports only .xyz file format. Prepare .xyz file by using following conversion tool from OUTCAR file of VASP to .xyz format file, or any .xyz file converted from output file of some DFT calculation program.  
   
  i) Put or copy OUTCAR file in some directory  
 
@@ -64,14 +64,31 @@ HDNNP training application supports only .xyz file format. Prepare .xyz file by 
 ```  
   
 ### _Step-3. Run hdnnpy train_  
-* At the directory which config.py exists, run hdnnpy train.  
+* At the directory which training_config.py exists, run hdnnpy train.  
    `$ hdnnpy train`  
   => After finishing training, "output" directory is created  
   
 ## 2. Predict  
 _[Predict energies and/or forces for atomic structures using trained HDNNP]_  
- (Not yet)    
+### _Step-1. Edit prediction_config.py_  
+*  Copy “prediction_config.py” under /HDNNP/examples directory to adequate directory (Or just use it).  
+  Edit necessary configuration according to your running purpose and environment. At least, following configuration should be given. Other configuration are optional and can be used default.  
   
+```html
+   * c.PredictionConfig.data_file
+      =>Path to xyz format data file used for HDNNP prediction. 
+         ex.) ='./data/GaN.xyz'  
+
+   * c.PredictionConfig.order 
+      =>Order of differentiation used for calculation of descriptor & property datasets and HDNNP prediction. 
+         0: energy, 1: force, for interatomic potential
+         ex.) =0
+```  
+  
+### _Step-3. Run hdnnpy predict_  
+* At the directory which prediction_config.py exists, run hdnnpy predict.  
+   `$ hdnnpy predict`  
+
 ## 3. Appendix  
 ### 1. Run as batch job_  
 * If you want to run hadnnpy and so on as batch job, make the job script for each server and submit.  
