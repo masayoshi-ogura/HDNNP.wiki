@@ -139,14 +139,16 @@ i) 必要なパッケージのインストール
 ```html
     $ pip install --upgrade pip   [=> 必要に応じPipを最新版にアップデート]
     $ pyenv rehash                [=> shims関連の環境を更新]
-    $ pip install numpy           [=> 数値演算パッケージのインストール]
-    $ pip install matplotlib      [=> データグラフ化パッケージのインストール]
-    $ pip install chainer         [=> 深層学習フレームワークのインストール]
-    $ pip install mpi4py          [=> 並列計算向けMessage Passing Interfaceのインストール]
-    $ pip install setuptools      [=> パッケージ管理ツールのインストール]
-    $ pip install phonopy         [=> Phonon演算パッケージのインストール]
     $ pip install ase             [=> Atomic Simulation Environmentのインストール]  
-    $ pip install scikit-optimize [=> 機械学習におけるブラックボックス関数最小化のためのライブラリ群のインストール]
+    $ pip install chainer         [=> 深層学習フレームワークのインストール]
+    $ pip install matplotlib      [=> データグラフ化パッケージのインストール]
+    $ pip install mpi4py          [=> 並列計算向けMessage Passing Interfaceのインストール]
+    $ pip install numpy           [=> 数値演算パッケージのインストール]
+    $ pip install pyyaml          [=> YAML対応パッケージのインストール]
+    $ pip install scikit-learn    [=> Python向け機械学習ライブラリパッケージのインストール]
+    $ pip install scipy           [=> 高機能数値演算パッケージのインストール]
+    $ pip install tqdm            [=> プログレスバー表示ツールのインストール]
+    $ pip install traitlets       [=> Pythonクラス機能強化フレームワークパッケージのインストール]
 ```  
   
 ii) HDNNPリポジトリをGit clone または Git pull  
@@ -164,7 +166,7 @@ ii) HDNNPリポジトリをGit clone または Git pull
 
 iv) hdnnpyをビルド  
 ```html  
-    $ pipenv install  
+    $ pip install --editable  
     $ which hdnnpy         [=> hdnnpyがビルドされ存在していることを確認]  
 ```  
   
