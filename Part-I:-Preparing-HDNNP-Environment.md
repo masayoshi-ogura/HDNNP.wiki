@@ -140,14 +140,16 @@ i) Install necessary packages
 ```html
     $ pip install --upgrade pip   [=> Update pip to latest version if needed]
     $ pyenv rehash                [=> Rehash shims environment]
-    $ pip install numpy           [=> Install arithmetic package]
-    $ pip install matplotlib      [=> Install data plotting package]
-    $ pip install chainer         [=> Install deep learining framework package]
-    $ pip install mpi4py          [=> Install message passing interface for parallel computing]
-    $ pip install setuptools      [=> Install package management tools]
-    $ pip install phonopy         [=> Install phonon calculation package]
     $ pip install ase             [=> Install Atomic Simulation Environment]  
-    $ pip install scikit-optimize [=> Install optimization library for minimizing black-box functions ]
+    $ pip install chainer         [=> Install deep learining framework package]
+    $ pip install matplotlib      [=> Install data plotting package]
+    $ pip install mpi4py          [=> Install message passing interface for parallel computing]
+    $ pip install numpy           [=> Install arithmetic package]
+    $ pip install pyyaml          [=> Install YAML handling package]
+    $ pip install scikit-learn    [=> Install machine learning library package for Python]
+    $ pip install scipy           [=> Install advanced arithmetic package]
+    $ pip install tqdm            [=> Install displaying progress-bar tool]
+    $ pip install traitlets       [=> Install Python class empowered framework package]
 ```  
   
 ii) Git clone or pull HDNNP  
