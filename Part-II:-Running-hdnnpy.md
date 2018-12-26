@@ -1,62 +1,83 @@
 [Part II: Running hdnnpy]   
 ============================  
-### _hdnnpy has 4 running mode : Train/Predict/Param-search/Sym-func_  
+### _hdnnpy has 2 running mode : Train & Predict_  
   
 ## 1. Train  
 _[Train a HDNNP to optimize energies and/or forces]_  
-### _Step-1. Create XYZ file from VASP OUTCAR file_  
+### _Step-1. Pre-processing: Prepare XYZ file_  
+HDNNP training application supports only .xyz file format. Prepare .xyz file by using following conversion tool from OUTCAR file of VASP to .xyz format file, or any other conversion tool from output file of some DFT calculation program to .xyz format file.  
+  
  i) Put or copy OUTCAR file in some directory  
 
- ii) in that directory, run vasp2xyz script  
-*   `$ vasp2xyz [PREFIX] [OUTCAR file] [XYZ file]`  
+ ii) in that directory, run outcar2xyz script  
+*   `$ outcar2xyz [PREFIX] [OUTCAR file] [XYZ file]`  
    => 3 parameters are mandatory  
       [PREFIX] : type name like as Crystal, Dimer, Surface, etc  
       [OUTCAR file] : OUTCAR file name (input data)  
       [XYZ file] : XYZ file name (output data)  
-      Example: `$ vasp2xyz Crystal ./OUTCAR GaN.xyz`  
+      Example: `$ outcar2xyz Crystal ./OUTCAR GaN.xyz`  
 
-### _Step-2. Edit config.py_  
-*  Copy “config.py” under /HDNNP/test directory to adequate directory (Or just use it).  
-  Edit following part according to your running purpose and environment.  
-  Values in comment line (started by “#”) is set by default. If you want to change it,  
-  activate its line and modify the value.  
+### _Step-2. Edit training_config.py_  
+*  Copy “training_config.py” under /HDNNP/examples directory to adequate directory (Or just use it).  
+  Edit necessary configuration according to your running purpose and environment. At least, following configuration should be given. Other configuration are optional and can be used default.  
+  
+```html
+   * c.DatasetConfig.parameters  
+      =>Parameters are used for the specified descriptor dataset of symmetry functions.  
+        Set as Dict{key:List[Tuple(parameters)]} by type1 [Rc], type2 [Rc, eta, Rs], type4 [Rc, eta, lambda, zeta]
+         ex.) ={'type1':[(5.0,),], 'type2':[(5.0, 0.01, 2.0),], 'type4':[(5.0, 0.01, -1, 1),]}
 
-*   `Line 13: # stg.file.out_dir = 'output'`  
-    => Default output directory name is ‘output’    
+   * c.ModelConfig.layers
+      =>Structure of a neural network constituting HDNNP. Set as List[Tuple(Int(# of nodes), Str(activation function))].
+        Activation function of the last layer must be "identity".
+         ex.) =[(90, 'tanh'), (90, 'tanh'), (1, 'identity'),]
 
-*   `Line 15: stg.dataset.xyz_file = 'data/GaN.xyz'`  
-    => Modify 'data/GaN.xyz' to XYZ file folder&name which is created at above Step-3  
+   * c.TrainingConfig.data_file
+      =>Path to a xyz format data file prepared by above Step-1. 
+         ex.) ='./data/GaN.xyz'  
 
-*   `Line 16: # stg.dataset.config = ['all']`  
-    => Default ‘all’ means all of config_type included in XYZ file is (are) picked up automatically.  
-      If you want to specify the config_type, activate this line and list the targeted config_type.   
+   * c.TrainingConfig.batch_size
+      =>Number of data within each batch
+         ex.) =100
 
-*   `Line 17~56:`  
-    => Modify each value according to your running purpose  
+   * c.TrainingConfig.epoch
+      =>Maximum number of training loops
+         ex.) =100
 
+   * c.TrainingConfig.order
+      =>Order of differentiation used for calculation of descriptor & property datasets and HDNNP training. 
+         0: energy, 1: force, for interatomic potential
+         ex.) =1
+
+   * c.TrainingConfig.loss_function
+      =>Name of loss function and parameters of it. Set as Tuple(Str(name), Dict{parameters}).
+         ex.) =('mix', {'mixing_beta': 0.5})
+                *mixing_beta determines the loss weight by beta : (1-beta)*Energy_loss + beta*Force_loss
+
+   * c.TrainingConfig.interval
+      =>Length of interval of training epochs used for checking metrics value
+         ex.) =10
+
+   * c.TrainingConfig.patients
+      =>Counts to let `chainer.training.triggers.EarlyStoppingTrigger` be patient
+         ex.) =5
+```  
+  
 ### _Step-3. Run hdnnpy train_  
 * At the directory which config.py exists, run hdnnpy train.  
    `$ hdnnpy train`  
-  => output directory and files are created  
+  => After finishing training, "output" directory is created  
   
 ## 2. Predict  
 _[Predict energies and/or forces for atomic structures using trained HDNNP]_  
  (Not yet)    
   
-## 3. Param-search  
-_[Search for the best set of hyperparameters using Bayesian Optimization method]_  
- (Not yet)  
- 
-## 4. Sym-func  
-_[Calculate symmetry functions of atomic structures]_  
- (Not yet)  
-  
-## 5. Appendix  
+## 3. Appendix  
 ### 1. Run as batch job_  
 * If you want to run hadnnpy and so on as batch job, make the job script for each server and submit.  
   (Caution) Pipenv shell doesn't work well for batch job, so adding 'pipenv run' to each run command is needed in job script as follows when pipenv environmental is used.  
   
-* Example of job script for MUSE (SGE job)  
+* Example of job script for 24 core parallel computing on MUSE (SGE job)  
 ```html
     #!/bin/zsh
     #$ -cwd
@@ -66,7 +87,7 @@ _[Calculate symmetry functions of atomic structures]_
     #$ -q all.q
     #$ -pe x24 24
 
-    pipenv run mpirun -np 24 hdnnpy training     [=> 'pipenv run' is added]
+    pipenv run mpirun -np 24 hdnnpy train     [=> 'pipenv run' is added]
 ```  
   
 
