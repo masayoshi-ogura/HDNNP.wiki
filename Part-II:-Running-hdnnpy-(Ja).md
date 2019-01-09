@@ -1,6 +1,6 @@
 [Part II: hdnnpyの実行方法]   
 ============================  
-### _hdnnpyには２つの実行モード（Train/Predict）あり_  
+### _hdnnpyには３つの実行モード（Train/Predict/Convert）あり_  
   
 ## 1. 学習 (Train)  
 _[エネルギー and/or 力を最適化するHDNNPの学習]_    
@@ -86,7 +86,14 @@ _[学習されたHDNNPを使用した原子構造に対するエネルギー and
 * Step-2で作成したtraining_config.pyが存在するディレクトリにてhdnnpy predictを実行  
    `$ hdnnpy predict`  
   
-## 3. 補足  
+## 3. Convert (変換) 
+_[Trainの出力ファイルを特定フォーマットのファイルに変換]_  
+* 現在はHDNNP-LAMMPS用ポテンシャルファイルとしての"lammps"フォーマットのみサポート  
+### _Step-1. hdnnpy convertを実行_  
+* Trainの出力ディレクトリが存在するディレクトリにてhdnnpy convertを実行。Configファイルは非参照。  
+   `$ hdnnpy convert`  
+  
+## 4. 補足  
 ### 1. バッチジョブによる実行  
 * hadnnpyなどをバッチジョブで実行したい場合は、各サーバに応じたジョブスクリプトを作成し投入。  
   (注意) Pipenv環境を使用している場合、Pipenv shellはバッチジョブでは無効のため、下記例のようにジョブスクリプトにおける各実行コマンドの前に'pipenv run'を付加する必要がある。  
