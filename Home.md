@@ -41,8 +41,8 @@ Step-2. Run hdnnpy predict
 -- hdnnpy predictの実行 --  
   
 3. Convert (変換)  
-[Convert output file of training to specific format file. Currently,only "lammps" format as the potential file for HDNNP-LAMMPS program is supported]  
--- [Trainingの出力ファイルを特定フォーマットのファイルに変換。現在はHDNNP-LAMMPS用のポテンシャルファイルとして"lammps"フォーマットのみサポート]--  
+[Convert output file of training to specific format file]  
+-- [Trainingの出力ファイルを特定フォーマットのファイルに変換]--  
 Step-1. Run hdnnpy convert  
 -- hdnnpy convertの実行 --  
   
