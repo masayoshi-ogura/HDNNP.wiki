@@ -1,6 +1,6 @@
 [Part II: Running hdnnpy]   
 ============================  
-### _hdnnpy has 2 running mode : Train & Predict_  
+### _hdnnpy has 3 running mode : Train & Predict & Convert_  
   
 ## 1. Train  
 _[Train a HDNNP to optimize energies and/or forces]_  
@@ -88,8 +88,15 @@ _[Predict energies and/or forces for atomic structures using trained HDNNP]_
 ### _Step-2. Run hdnnpy predict_  
 * At the directory which prediction_config.py exists, run hdnnpy predict.  
    `$ hdnnpy predict`  
-
-## 3. Appendix  
+  
+## 3. Convert  
+_[Convert output file of training to specific format file]_  
+* Currently, only "lammps" format as the potential file for HDNNP-LAMMPS program is supported.  
+### _Step-1. Run hdnnpy convert_  
+* At the directory which includes training output directory, run hdnnpy convert.  Config file is not referred.  
+   `$ hdnnpy convert`  
+  
+## 4. Appendix  
 ### 1. Run as batch job_  
 * If you want to run hadnnpy and so on as batch job, make the job script for each server and submit.  
   (Caution) Pipenv shell doesn't work well for batch job, so adding 'pipenv run' to each run command is needed in job script as follows when pipenv environmental is used.  
