@@ -82,8 +82,8 @@ _[学習されたHDNNPを使用した原子構造に対するエネルギー and
          0: 原子間ポテンシャルのエネルギー, 1: 原子間ポテンシャルの力
          ex.) =0
 ```    
-### _Step-2. hdnnpy trainを実行_  
-* Step-2で作成したtraining_config.pyが存在するディレクトリにてhdnnpy predictを実行  
+### _Step-2. hdnnpy predictを実行_  
+* Step-1で作成したprediction_config.pyが存在するディレクトリにてhdnnpy predictを実行  
    `$ hdnnpy predict`  
   
 ## 3. Convert (変換) 
